@@ -136,7 +136,7 @@ p { margin: 0 0 1em; }
 .theme__btn { margin-top: auto; align-self: flex-start; padding: 7px 13px; font: 600 12px var(--sans); background: var(--t-accent); color: var(--t-accent-text); border-radius: var(--t-btn-radius); }
 .theme--minimal { --t-bg: #ffffff; --t-text: #141414; --t-muted: #6b6b6b; --t-border: #e7e7e4; --t-accent: #141414; --t-accent-text: #ffffff; --t-radius: 8px; --t-btn-radius: 8px; --t-head: Inter, "Segoe UI Variable", "Segoe UI", system-ui, sans-serif; }
 .theme--dark { --t-bg: #0f0f11; --t-text: #ededee; --t-muted: #9b9ba3; --t-border: #26262c; --t-accent: #c7b9ff; --t-accent-text: #120f1f; --t-radius: 12px; --t-btn-radius: 12px; --t-head: "Avenir Next", Avenir, Futura, "Century Gothic", "Trebuchet MS", sans-serif; }
-.theme--luxury { --t-bg: #f7f3ec; --t-text: #1f1b16; --t-muted: #7b7064; --t-border: #e0d6c6; --t-accent: #9a7b4f; --t-accent-text: #fbf8f2; --t-radius: 0; --t-btn-radius: 0; --t-head: Didot, "Bodoni 72", "Bodoni MT", "Noto Serif Display", Georgia, serif; }
+.theme--luxury { --t-bg: #f7f3ec; --t-text: #1f1b16; --t-muted: #7b7064; --t-border: #e0d6c6; --t-accent: #7d6238; --t-accent-text: #fbf8f2; --t-radius: 0; --t-btn-radius: 0; --t-head: Didot, "Bodoni 72", "Bodoni MT", "Noto Serif Display", Georgia, serif; }
 
 /* security */
 .checks { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
